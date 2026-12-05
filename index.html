@@ -125,6 +125,351 @@ footer{border-top:1px solid var(--line);padding:28px 0 34px;color:#7b8799;font-s
    <details><summary data-en="Is the plugin available in Greek?" data-el="Το plugin διατίθεται στα Ελληνικά;">Is the plugin available in Greek?</summary><p data-en="Yes. The Statora Plus Pro admin interface is available in Greek. This product website can be switched between English and Greek using the language control at the top." data-el="Ναι. Το περιβάλλον διαχείρισης του Statora Plus Pro είναι διαθέσιμο στα Ελληνικά. Η ιστοσελίδα παρουσίασης μπορεί να εμφανιστεί στα Αγγλικά ή στα Ελληνικά από την επιλογή γλώσσας στην κορυφή.">Yes. The Statora Plus Pro admin interface is available in Greek. This product website can be switched between English and Greek using the language control at the top.</p></details>
   </div>
  </div></section>
+ 
+<style>
+/* Statora Plus Pro — Pricing */
+.pricing-section {
+  background: var(--pale);
+}
+.pricing-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+.pricing-heading .section-intro {
+  margin-bottom: 0;
+}
+.pricing-currency {
+  display: flex;
+  gap: 4px;
+  padding: 5px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+  flex-shrink: 0;
+}
+.pricing-currency button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 15px;
+  background: transparent;
+  color: var(--muted);
+  font-weight: 800;
+  cursor: pointer;
+}
+.pricing-currency button[aria-pressed="true"] {
+  background: var(--blue);
+  color: #fff;
+}
+.pricing-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.pricing-card {
+  display: flex;
+  flex-direction: column;
+  padding: 27px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 10px 30px #0b28520a;
+}
+.pricing-card.featured {
+  border: 2px solid var(--blue);
+  box-shadow: 0 18px 42px #3155f51a;
+}
+.pricing-card h3 {
+  margin: 0 0 7px;
+}
+.pricing-card .license-note {
+  color: var(--muted);
+  font-size: .88rem;
+  margin-bottom: 20px;
+}
+.pricing-row {
+  padding: 17px 0;
+  border-top: 1px solid #edf0f6;
+}
+.pricing-label {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--muted);
+  font-size: .82rem;
+  font-weight: 750;
+}
+.pricing-amount {
+  color: var(--navy);
+  font-size: 1.75rem;
+  line-height: 1.2;
+  font-weight: 850;
+  letter-spacing: -.04em;
+}
+.pricing-amount small {
+  color: var(--muted);
+  font-size: .82rem;
+  font-weight: 650;
+  letter-spacing: 0;
+}
+.pricing-detail {
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: .8rem;
+}
+.pricing-card .btn {
+  width: 100%;
+  margin-top: auto;
+}
+.pricing-badge {
+  display: inline-block;
+  align-self: flex-start;
+  margin-bottom: 13px;
+  padding: 5px 9px;
+  border-radius: 8px;
+  background: #eef2ff;
+  color: var(--blue);
+  font-size: .72rem;
+  font-weight: 850;
+}
+.pricing-footnote {
+  margin: 22px 0 0;
+  color: var(--muted);
+  font-size: .83rem;
+}
+@media (max-width: 900px) {
+  .pricing-cards {
+    grid-template-columns: 1fr;
+  }
+  .pricing-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .pricing-currency {
+    width: 100%;
+  }
+  .pricing-currency button {
+    flex: 1;
+  }
+}
+</style>
+
+<section class="section pricing-section" id="pricing">
+  <div class="container">
+    <span class="eyebrow"
+      data-en="Simple, flexible licensing"
+      data-el="Απλές και ευέλικτες άδειες">
+      Simple, flexible licensing
+    </span>
+
+    <div class="pricing-heading">
+      <div>
+        <h2
+          data-en="Choose the license for your store."
+          data-el="Επίλεξε την άδεια για το κατάστημά σου.">
+          Choose the license for your store.
+        </h2>
+        <p class="section-intro"
+          data-en="Compare licenses and choose monthly or annual billing. You can select your billing period and currency again at checkout."
+          data-el="Σύγκρινε τις άδειες και επίλεξε μηνιαία ή ετήσια χρέωση. Μπορείς να επιλέξεις ξανά περίοδο χρέωσης και νόμισμα στο checkout.">
+          Compare licenses and choose monthly or annual billing. You can select your billing period and currency again at checkout.
+        </p>
+      </div>
+
+      <div class="pricing-currency" role="group" aria-label="Currency">
+        <button type="button" data-pricing-currency="EUR" aria-pressed="true">EUR €</button>
+        <button type="button" data-pricing-currency="USD" aria-pressed="false">USD $</button>
+      </div>
+    </div>
+
+    <div class="pricing-cards">
+
+      <!-- Single Site -->
+      <article class="pricing-card">
+        <h3 data-en="Single Site" data-el="1 ιστοσελίδα">Single Site</h3>
+        <p class="license-note"
+          data-en="For one WooCommerce store"
+          data-el="Για ένα WooCommerce κατάστημα">
+          For one WooCommerce store
+        </p>
+
+        <div class="pricing-row">
+          <span class="pricing-label" data-en="Monthly" data-el="Μηνιαία">Monthly</span>
+          <div class="pricing-amount">
+            <span data-pricing-value="single-month">€9.90</span>
+            <small data-en="/ month" data-el="/ μήνα">/ month</small>
+          </div>
+          <div class="pricing-detail" data-en="Billed monthly" data-el="Χρέωση κάθε μήνα">Billed monthly</div>
+        </div>
+
+        <div class="pricing-row">
+          <span class="pricing-label" data-en="Annual" data-el="Ετήσια">Annual</span>
+          <div class="pricing-amount">
+            <span data-pricing-value="single-annual-month">€7.49</span>
+            <small data-en="/ month" data-el="/ μήνα">/ month</small>
+          </div>
+          <div class="pricing-detail">
+            <span data-pricing-value="single-annual-total">€89.90</span>
+            <span data-en=" billed annually" data-el=" με ετήσια χρέωση"> billed annually</span>
+          </div>
+        </div>
+
+        <a class="btn btn-primary"
+          href="https://checkout.freemius.com/plugin/46802/plan/83292/?billing_cycle_selector=responsive_list"
+          target="_blank" rel="noopener noreferrer"
+          data-en="Choose Single Site"
+          data-el="Επιλογή 1 ιστοσελίδας">
+          Choose Single Site
+        </a>
+      </article>
+
+      <!-- 5 Sites -->
+      <article class="pricing-card featured">
+        <span class="pricing-badge"
+          data-en="For growing stores"
+          data-el="Για αναπτυσσόμενα καταστήματα">
+          For growing stores
+        </span>
+        <h3 data-en="5 Sites" data-el="5 ιστοσελίδες">5 Sites</h3>
+        <p class="license-note"
+          data-en="For up to five WooCommerce stores"
+          data-el="Για έως πέντε WooCommerce καταστήματα">
+          For up to five WooCommerce stores
+        </p>
+
+        <div class="pricing-row">
+          <span class="pricing-label" data-en="Monthly" data-el="Μηνιαία">Monthly</span>
+          <div class="pricing-amount">
+            <span data-pricing-value="five-month">€39.90</span>
+            <small data-en="/ month" data-el="/ μήνα">/ month</small>
+          </div>
+          <div class="pricing-detail" data-en="Billed monthly" data-el="Χρέωση κάθε μήνα">Billed monthly</div>
+        </div>
+
+        <div class="pricing-row">
+          <span class="pricing-label" data-en="Annual" data-el="Ετήσια">Annual</span>
+          <div class="pricing-amount">
+            <span data-pricing-value="five-annual-month">€35.83</span>
+            <small data-en="/ month" data-el="/ μήνα">/ month</small>
+          </div>
+          <div class="pricing-detail">
+            <span data-pricing-value="five-annual-total">€429.90</span>
+            <span data-en=" billed annually" data-el=" με ετήσια χρέωση"> billed annually</span>
+          </div>
+        </div>
+
+        <a class="btn btn-primary"
+          href="https://checkout.freemius.com/plugin/46802/plan/83292/?billing_cycle_selector=responsive_list"
+          target="_blank" rel="noopener noreferrer"
+          data-en="Choose 5 Sites"
+          data-el="Επιλογή 5 ιστοσελίδων">
+          Choose 5 Sites
+        </a>
+      </article>
+
+      <!-- 10 Sites -->
+      <article class="pricing-card">
+        <h3 data-en="10 Sites" data-el="10 ιστοσελίδες">10 Sites</h3>
+        <p class="license-note"
+          data-en="For up to ten WooCommerce stores"
+          data-el="Για έως δέκα WooCommerce καταστήματα">
+          For up to ten WooCommerce stores
+        </p>
+
+        <div class="pricing-row">
+          <span class="pricing-label" data-en="Monthly" data-el="Μηνιαία">Monthly</span>
+          <div class="pricing-amount">
+            <span data-pricing-value="ten-month">€69.90</span>
+            <small data-en="/ month" data-el="/ μήνα">/ month</small>
+          </div>
+          <div class="pricing-detail" data-en="Billed monthly" data-el="Χρέωση κάθε μήνα">Billed monthly</div>
+        </div>
+
+        <div class="pricing-row">
+          <span class="pricing-label" data-en="Annual" data-el="Ετήσια">Annual</span>
+          <div class="pricing-amount">
+            <span data-pricing-value="ten-annual-month">€62.49</span>
+            <small data-en="/ month" data-el="/ μήνα">/ month</small>
+          </div>
+          <div class="pricing-detail">
+            <span data-pricing-value="ten-annual-total">€749.90</span>
+            <span data-en=" billed annually" data-el=" με ετήσια χρέωση"> billed annually</span>
+          </div>
+        </div>
+
+        <a class="btn btn-primary"
+          href="https://checkout.freemius.com/plugin/46802/plan/83292/?billing_cycle_selector=responsive_list"
+          target="_blank" rel="noopener noreferrer"
+          data-en="Choose 10 Sites"
+          data-el="Επιλογή 10 ιστοσελίδων">
+          Choose 10 Sites
+        </a>
+      </article>
+
+    </div>
+
+    <p class="pricing-footnote"
+      data-en="Prices are before applicable taxes. The checkout shows the final total based on your billing country. Annual plans are charged once per year."
+      data-el="Οι τιμές δεν περιλαμβάνουν τυχόν εφαρμοζόμενους φόρους. Το checkout εμφανίζει το τελικό ποσό ανάλογα με τη χώρα χρέωσης. Οι ετήσιες συνδρομές χρεώνονται μία φορά τον χρόνο.">
+      Prices are before applicable taxes. The checkout shows the final total based on your billing country. Annual plans are charged once per year.
+    </p>
+  </div>
+</section>
+
+<script>
+(() => {
+  const values = {
+    EUR: {
+      "single-month": "€9.90",
+      "single-annual-month": "€7.49",
+      "single-annual-total": "€89.90",
+      "five-month": "€39.90",
+      "five-annual-month": "€35.83",
+      "five-annual-total": "€429.90",
+      "ten-month": "€69.90",
+      "ten-annual-month": "€62.49",
+      "ten-annual-total": "€749.90"
+    },
+    USD: {
+      "single-month": "$10.90",
+      "single-annual-month": "$8.33",
+      "single-annual-total": "$99.90",
+      "five-month": "$44.90",
+      "five-annual-month": "$39.99",
+      "five-annual-total": "$479.90",
+      "ten-month": "$79.90",
+      "ten-annual-month": "$70.83",
+      "ten-annual-total": "$849.90"
+    }
+  };
+
+  const buttons = document.querySelectorAll("[data-pricing-currency]");
+  const priceElements = document.querySelectorAll("[data-pricing-value]");
+
+  function setPricingCurrency(currency) {
+    priceElements.forEach(element => {
+      element.textContent = values[currency][element.dataset.pricingValue];
+    });
+
+    buttons.forEach(button => {
+      button.setAttribute(
+        "aria-pressed",
+        String(button.dataset.pricingCurrency === currency)
+      );
+    });
+  }
+
+  buttons.forEach(button => {
+    button.addEventListener("click", () => {
+      setPricingCurrency(button.dataset.pricingCurrency);
+    });
+  });
+
+  setPricingCurrency("EUR");
+})();
+</script>
+
  <section class="purchase-section" id="purchase"><div class="container"><div class="purchase-box">
   <div><span class="eyebrow" data-en="Statora Plus Pro" data-el="Statora Plus Pro">Statora Plus Pro</span><h2 data-en="Make your store data work harder." data-el="Αξιοποίησε καλύτερα τα δεδομένα του καταστήματός σου.">Make your store data work harder.</h2><p data-en="Explore product analytics, comparisons and reporting built for WooCommerce store workflows." data-el="Εξερεύνησε analytics προϊόντων, συγκρίσεις και αναφορές σχεδιασμένα για τη ροή εργασίας καταστημάτων WooCommerce.">Explore product analytics, comparisons and reporting built for WooCommerce store workflows.</p></div>
   <a class="btn btn-secondary"
@@ -137,7 +482,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 34px;color:#7b8799;font-s
 </a>
  </div></div></section>
 </main>
-<footer><div class="container footer-inner"><div><div class="footer-brand">Statora Plus <b>Pro</b></div><div data-en="Advanced WooCommerce Analytics" data-el="Προηγμένα Analytics για WooCommerce">Advanced WooCommerce Analytics</div></div><div class="footer-links"><a href="#features" data-en="Features" data-el="Δυνατότητες">Features</a><a href="#screenshots" data-en="Screenshots" data-el="Στιγμιότυπα">Screenshots</a><a href="#faq" data-en="FAQ" data-el="Συχνές ερωτήσεις">FAQ</a><a href="https://github.com/freemind95/statora-plus-pro-assets" target="_blank" rel="noopener" data-en="Website repository" data-el="Repository ιστοσελίδας">Website repository</a></div><div>© <span id="year"></span> Statora Plus Pro</div></div></footer>
+<footer><div class="container footer-inner"><div><div class="footer-brand">Statora Plus <b>Pro</b></div><div data-en="Advanced WooCommerce Analytics" data-el="Προηγμένα Analytics για WooCommerce">Advanced WooCommerce Analytics</div></div><div class="footer-links"><a href="#features" data-en="Features" data-el="Δυνατότητες">Features</a><a href="#screenshots" data-en="Screenshots" data-el="Στιγμιότυπα">Screenshots</a><a href="#pricing" data-en="Pricing" data-el="Τιμές">Pricing</a><a href="#faq" data-en="FAQ" data-el="Συχνές ερωτήσεις">FAQ</a><a href="https://github.com/freemind95/statora-plus-pro-assets" target="_blank" rel="noopener" data-en="Website repository" data-el="Repository ιστοσελίδας">Website repository</a></div><div>© <span id="year"></span> Statora Plus Pro</div></div></footer>
 <dialog class="dialog" id="image-dialog"><div class="dialog-head"><span id="dialog-title">Screenshot</span><button class="dialog-close" id="dialog-close" type="button" aria-label="Close image">×</button></div><img id="dialog-image" src="" alt="Enlarged Statora Plus Pro screenshot"></dialog>
 <script>
 (()=>{
